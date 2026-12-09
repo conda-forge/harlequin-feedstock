@@ -45,7 +45,9 @@ requirements:
     - msgspec >=0.19,<1
 tests:
   - python:
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
       imports:
         - harlequin
   - requirements:
@@ -62,6 +64,7 @@ about:
   repository: https://github.com/tconbeer/harlequin
 
 extra:
+  feedstock-name: harlequin
   recipe-maintainers:
     - moritzwilksch
     - xhochy
